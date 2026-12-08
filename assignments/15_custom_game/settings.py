@@ -15,13 +15,13 @@ class Settings:
         self.ship_image = "assignments/15_custom_game/media/ship.png"
         self.ship_width = 50
         self.ship_height = 50
-        self.ship_scale = 0.5
+        self.ship_scale = 1
         self.ship_speed = 3
 
         # alien settings
         self.alien_image = "assignments/15_custom_game/media/alien.png"
-        self.alien_width = 5
-        self.alien_height = 5
+        self.alien_width = 0.5
+        self.alien_height = 0.5
         self.alien_speed = 0.75
         self.alien_direction = 1
 

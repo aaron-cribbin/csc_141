@@ -23,7 +23,7 @@ class AlienInvasion:
 
         self.screen = pygame.display.set_mode(
             (self.settings.screen_width, self.settings.screen_height))
-        self.background = pygame.image.load('assignments/15_custom_game/media/space.jpg')
+        self.background = pygame.image.load('assignments/15_custom_game/media/background.webp')
         self.background = pygame.transform.scale(self.background,(self.settings.screen_width, self.settings.screen_height))
         pygame.display.set_caption("Alien Invasion")
         self.clock = pygame.time.Clock()

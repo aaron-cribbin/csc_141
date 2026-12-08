@@ -24,7 +24,6 @@ class Alien(Sprite):
 		self.x = float(self.rect.x)
 
 	def update(self):
-		"""Move the alien back and forth horizontally."""
 		self.x += self.settings.alien_speed * self.settings.alien_direction
 		self.x = max(0, min(self.x, self.screen.get_width() - self.rect.width))
 		self.rect.x = round(self.x)
